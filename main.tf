@@ -28,7 +28,7 @@ resource "aws_s3_bucket" "lab" {
   bucket = "sigmoid-iac-${var.student_suffix}"
 
   tags = {
-    Name    = "sigmoid-iac-${var.student_suffix}"
+    Name    = "sigmoid-iac1-${var.student_suffix}"
     Owner   = var.student_suffix
     Lab     = "IaC-S3-CICD"
     Cleanup = "aws-cli-destroy"
