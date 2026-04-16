@@ -25,7 +25,7 @@ variable "student_suffix" {
 
 # Create the S3 bucket
 resource "aws_s3_bucket" "lab" {
-  bucket = "sigmoid-iac-${var.student_suffix}"
+  bucket = "sigmoid-iac1-${var.student_suffix}"
 
   tags = {
     Name    = "sigmoid-iac1-${var.student_suffix}"
